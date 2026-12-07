@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naveen Weds Shilpa</title>
+<meta name="description" content="Wedding invitation of Naveen Kumar B. and Shilpa G.G. — 16 to 18 December 2026, Harihara.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Marcellus&family=Lora:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Kannada:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, festive, devotional — a family's own lagna patrike, not a template
+   IDEA: temple toran + silk saree: peacock-blue silk, turmeric gold, banana-leaf green, marigold petals falling
+   PICTURE: couple in a gold temple-arch frame under a mango-leaf toran; a wide photo band mid-page
+   COLOUR and TYPE: peacock blue dominant, gold support, leaf green accent; Great Vibes for names, Marcellus headings, Lora body
+   LAYOUT: envelope → hero → countdown → couple → photo band → 3-day timeline → venue → families → contact */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#07131d);--ink:light-dark(#10243a,#eef2f4);--mut:light-dark(#4d6273,#b9c8d2);--mar:#0b4a6f;--mar2:#062c45;--gold:#d9a441;--gold2:#f3d58b;--leaf:#1e5b3c;--card:light-dark(#fff,#0f2433);--line:light-dark(#e6dcc4,#23405a);--hd:light-dark(#0b4a6f,#f3d58b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Lora,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,5vw,44px);color:var(--hd);text-align:center}
+.script{font-family:"Great Vibes",cursive;font-weight:400}
+.band{padding:clamp(48px,7vw,90px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.orn{display:block;margin:10px auto 30px;width:160px;height:18px;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:999px;background:var(--gold);color:#0b2235;font:600 16px Lora,serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.petal{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="o" viewBox="0 0 160 18"><path d="M0 9H62M98 9H160" stroke="currentColor" stroke-width="1.5"/><path d="M80 1 L88 9 L80 17 L72 9Z M66 9a3 3 0 1 0 0 .1M94 9a3 3 0 1 0 0 .1" fill="currentColor"/></symbol></svg>
+
+<style>
+#env{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#0f5d8a,var(--mar2) 70%);transition:opacity .9s .6s,visibility 0s 1.5s}
+#env.open{opacity:0;visibility:hidden}
+.envbox{position:relative;width:min(86vw,440px);aspect-ratio:1.45;background:#f6e6c4;border-radius:10px;box-shadow:0 30px 60px #0007;perspective:900px}
+.envbox::after{content:"";position:absolute;inset:0;border-radius:10px;background:linear-gradient(to top right,#ecd5a6 50%,transparent 50.5%) left/50% 100% no-repeat,linear-gradient(to top left,#ecd5a6 50%,transparent 50.5%) right/50% 100% no-repeat}
+.flap{position:absolute;inset:0 0 auto;height:58%;background:#e4c78e;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:2}
+#env.open .flap{transform:rotateX(180deg)}
+.seal{position:absolute;left:50%;top:58%;translate:-50% -50%;z-index:3;width:96px;height:96px;border-radius:50%;border:0;cursor:pointer;background:radial-gradient(circle at 35% 30%,#b3263f,#6b0f22 70%);box-shadow:0 0 0 6px #7a102888,0 6px 14px #0006;color:var(--gold2);font:40px "Great Vibes",cursive;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 13px #7a102844,0 6px 14px #0006}}
+.envtxt{position:absolute;left:0;right:0;bottom:-104px;text-align:center;color:var(--gold2)}
+.envtxt b{display:block;font:400 42px "Great Vibes",cursive;color:#fff}
+.envtxt span{font-size:15px;opacity:.85}
+.petal{position:fixed;top:-30px;z-index:40;width:14px;height:18px;border-radius:70% 0 70% 0;pointer-events:none;opacity:.85;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--r))}}
+</style>
+<div id="env" role="dialog" aria-label="Open the invitation">
+  <div class="envbox">
+    <div class="flap"></div>
+    <button class="seal" id="seal" aria-label="Open the invitation">N&amp;S</button>
+    <div class="envtxt"><b>You're Invited</b><span>Tap the seal to open</span></div>
+  </div>
+</div>
+
+<style>
+nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--mar2) 92%,transparent);backdrop-filter:blur(8px)}
+nav div{display:flex;gap:4px;overflow-x:auto;max-width:1100px;margin:0 auto;padding:8px 12px;scrollbar-width:none}
+nav a{flex:none;color:var(--gold2);text-decoration:none;font-size:15px;padding:8px 14px;border-radius:99px;min-height:40px;display:flex;align-items:center}
+nav a:hover{background:#ffffff18}
+nav .nm{font:26px "Great Vibes",cursive;color:#fff;margin-right:auto}
+</style>
+<nav aria-label="Sections"><div class="scroll">
+  <a class="nm" href="#top">N &amp; S</a><a href="#events">Celebrations</a><a href="#couple">Couple</a><a href="#venue">Venue</a><a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{position:relative;background:radial-gradient(ellipse at 50% 0,#0f5d8a,var(--mar) 45%,var(--mar2));color:#fbeed2;text-align:center;padding:0 max(5vw,16px) clamp(48px,6vw,80px)}
+.toran{display:block;width:100%;height:70px}
+.gods{display:flex;justify-content:center;flex-wrap:wrap;gap:2px 28px;font:600 14px "Noto Serif Kannada",serif;color:var(--gold2);margin:8px 0 22px}
+.hgrid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.arch{position:relative;width:min(100%,420px);margin:0 auto;aspect-ratio:3/4;border-radius:999px 999px 18px 18px;padding:10px;background:linear-gradient(160deg,var(--gold2),var(--gold) 40%,#a8742a);box-shadow:0 30px 60px #0005}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:999px 999px 12px 12px;display:block}
+.kal{font-size:15px;letter-spacing:.04em;color:var(--gold2)}
+.hero h1{font:400 clamp(58px,10vw,104px)/1 "Great Vibes",cursive;color:#fff;margin:10px 0 4px;text-shadow:0 4px 24px #0006}
+.hero h1 .amp{display:block;font-size:.5em;color:var(--gold);margin:4px 0}
+.sub{font-size:18px;font-style:italic;opacity:.9}
+.hdate{display:inline-flex;gap:14px;align-items:center;margin:20px 0 8px;padding:12px 24px;border-block:1px solid #d9a44199;font:22px Marcellus,serif;color:var(--gold2)}
+.hdate i{width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
+.hbtn{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.arch{width:min(76vw,340px)}}
+</style>
+<header class="hero" id="top">
+  <svg class="toran" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+    <defs><path id="lf" d="M0 0 C10 18 10 40 0 58 C-10 40 -10 18 0 0Z"/></defs>
+    <path d="M0 6 Q600 26 1200 6" stroke="#d9a441" stroke-width="3" fill="none"/><g id="tg"></g>
+  </svg>
+  <div class="gods"><span>॥ ಶ್ರೀ ಹುಣಸೇಕಟ್ಟೆ ಬಸವೇಶ್ವರ ಪ್ರಸನ್ನ ॥</span><span>॥ ಶ್ರೀ ಹೊನ್ನಮ್ಮದೇವಿ ಪ್ರಸನ್ನ ॥</span></div>
+  <div class="hgrid">
+    <div class="arch"><img src="img/couple.jpg" alt="Naveen Kumar and Shilpa"></div>
+    <div>
+      <div class="kal">WITH THE BLESSINGS OF OUR ELDERS</div>
+      <h1>Naveen Kumar<span class="amp">&amp;</span>Shilpa</h1>
+      <div class="sub">are getting married — and we'd love you to be there</div>
+      <div class="hdate">16 – 18 December 2026 <i></i> Harihara</div>
+      <div class="hbtn"><a class="btn" href="#events">See the celebrations</a><a class="btn ghost" href="#venue">Get directions</a></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.cd{background:var(--leaf);color:#fbeed2;text-align:center;background-image:radial-gradient(circle at 10% 20%,#ffffff12 0 80px,transparent 81px),radial-gradient(circle at 90% 80%,#ffffff10 0 110px,transparent 111px)}
+.cd h2{color:var(--gold2)}
+.cdg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:660px;margin:0 auto}
+.cdg div{background:#ffffff14;border:1px solid #f3d58b55;border-radius:18px;padding:18px 4px}
+.cdg b{display:block;font:clamp(34px,7vw,56px)/1 Marcellus,serif;color:#fff;font-variant-numeric:tabular-nums}
+.cdg span{font-size:14px;color:var(--gold2)}
+#done{font:26px Marcellus,serif;color:var(--gold2)}
+.cdn{margin-top:18px;font-style:italic;opacity:.9}
+</style>
+<section class="band cd">
+  <h2>Counting down to the Muhurtha</h2>
+  <svg class="orn" viewBox="0 0 160 18"><use href="#o"/></svg>
+  <div class="cdg" id="cdg">
+    <div><b id="d">–</b><span>Days</span></div><div><b id="h">–</b><span>Hours</span></div>
+    <div><b id="m">–</b><span>Minutes</span></div><div><b id="s">–</b><span>Seconds</span></div>
+  </div>
+  <p id="done" hidden>They're married! Thank you for your blessings.</p>
+  <p class="cdn">Friday, 18 December 2026 · 8:05 AM IST</p>
+</section>
+
+<style>
+.bless{text-align:center;max-width:760px;margin:0 auto;color:var(--mut);font-size:16px}
+.bless strong{display:block;color:var(--ink);font:22px Marcellus,serif;margin:6px 0}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(16px,4vw,40px);align-items:center;margin-top:44px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;text-align:center;box-shadow:0 14px 34px #0b4a6f1a;transition:transform .4s}
+.pc:hover{transform:translateY(-6px)}
+.pc img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.pc div{padding:20px 18px 26px}
+.pc small{display:block;color:var(--gold);font-size:14px;letter-spacing:.08em}
+.pc h3{font:400 clamp(40px,5vw,52px)/1.1 "Great Vibes",cursive;color:var(--hd);margin:4px 0 8px}
+.pc p{margin:0;font-size:15px;color:var(--mut)}
+.heart{font-size:44px;color:var(--gold);animation:beat 1.6s infinite}
+@keyframes beat{20%{transform:scale(1.2)}40%{transform:scale(1)}}
+@media(max-width:700px){.pair{grid-template-columns:1fr}.heart{text-align:center;margin:-8px 0}}
+</style>
+<section class="band" id="couple">
+  <div class="wrap">
+    <p class="bless">With the divine blessings of His Holiness Sri Taralabalu Jagadguru 1108
+      <strong>Parama Poojya Sri Sri Sri Dr. Shivamurthy Shivacharya Mahaswamiji</strong>
+      Sri Taralabalu Jagadguru Brihanmath, Sirigere</p>
+    <div class="pair">
+      <article class="pc">
+        <img src="img/groom.jpg" alt="Groom Naveen Kumar B." style="object-position:62% 30%">
+        <div><small>THE GROOM</small><h3>Naveen Kumar B.</h3>
+        <p>Eldest son of Late Smt. Manjamma &amp;<br>Late Sri B. Basavarajappa<br>Amaravathi, Harihara Taluk</p></div>
+      </article>
+      <div class="heart" aria-hidden="true">♥</div>
+      <article class="pc">
+        <img src="img/bride.jpg" alt="Bride Shilpa G.G." style="object-position:50% 15%">
+        <div><small>THE BRIDE</small><h3>Shilpa G.G.</h3>
+        <p>Beloved daughter of Smt. Sarojamma &amp;<br>Sri Goudru Basavarajappa<br>Amaravathi, Harihara Taluk</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.wide{position:relative;min-height:clamp(340px,60vw,620px);display:grid;align-items:end;color:#fff;overflow:hidden}
+.wide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.wide::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#031a2add)}
+.wide p{position:relative;z-index:1;margin:0;padding:0 max(5vw,16px) clamp(28px,5vw,56px);font:clamp(36px,6vw,64px)/1.1 "Great Vibes",cursive;text-align:center}
+.wide p span{display:block;font:16px Lora,serif;font-style:italic;color:var(--gold2);margin-top:8px}
+</style>
+<section class="wide" aria-label="Naveen and Shilpa">
+  <img src="img/couple2.jpg" alt="Shilpa smiling at Naveen" loading="lazy">
+  <p>Two hearts, two families, one celebration<span>Amaravathi · Harihara</span></p>
+</section>
+
+<style>
+.ev{background:linear-gradient(var(--mar),var(--mar2));color:#fbeed2}
+.ev h2{color:var(--gold2)}
+.tl{position:relative;max-width:900px;margin:0 auto;display:grid;gap:26px}
+.tl::before{content:"";position:absolute;left:58px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--gold),#d9a44133)}
+.ec{position:relative;display:grid;grid-template-columns:118px minmax(0,1fr);gap:20px;align-items:start}
+.day{position:relative;z-index:1;width:118px;text-align:center;background:var(--gold);color:#0b2235;border-radius:18px;padding:12px 6px;box-shadow:0 0 0 6px var(--mar)}
+.day b{display:block;font:44px/1 Marcellus,serif}
+.day span{font-size:13px;font-weight:600}
+.eb{border:1px solid #d9a44166;border-radius:22px;padding:22px 24px;background:#ffffff0d}
+.eb .tag{font-size:13px;letter-spacing:.08em;color:var(--gold2)}
+.eb h3{font-size:clamp(24px,3.4vw,30px);color:#fff;margin:4px 0 6px}
+.eb .tm{font-size:18px;color:var(--gold2);white-space:nowrap}
+.eb ul{margin:10px 0 14px;padding-left:20px;opacity:.92}
+.eb .btn{min-height:42px;font-size:15px;padding:8px 18px}
+.eb.star{background:linear-gradient(135deg,#d9a44133,#ffffff0d);border-color:var(--gold)}
+.panch{max-width:760px;margin:34px auto 0;text-align:center;font-size:15px;color:#f3d58bcc;font-style:italic}
+@media(max-width:600px){.tl::before{left:39px}.ec{grid-template-columns:80px minmax(0,1fr);gap:14px}.day{width:80px}.day b{font-size:34px}.eb{padding:18px}}
+</style>
+<section class="band ev" id="events">
+  <h2>Three Days of Celebration</h2>
+  <svg class="orn" viewBox="0 0 160 18"><use href="#o"/></svg>
+  <div class="tl">
+    <div class="ec"><div class="day"><b>16</b><span>DEC · WED</span></div>
+      <div class="eb"><div class="tag">DAY ONE</div><h3>Devara Karya &amp; Arishina Shastra</h3>
+        <div class="tm">Haldi · Dance · Celebrations</div>
+        <ul><li>Devara Karya — prayers to the family deities</li><li>Arishina Shastra — the turmeric (haldi) ceremony</li><li>An evening of dance, music and fun with family and friends</li></ul>
+        <p style="margin:0 0 14px">Please join us on the 16th — come ready to dance!</p>
+        <a class="btn" target="_blank" rel="noopener" data-cal="16"></a></div></div>
+    <div class="ec"><div class="day"><b>17</b><span>DEC · THU</span></div>
+      <div class="eb"><div class="tag">DAY TWO</div><h3>Reception (Arathakshathe)</h3>
+        <div class="tm">From 7:30 PM onwards</div>
+        <ul><li>Evening reception to welcome the bride and groom</li><li>Dinner with family and friends</li></ul>
+        <a class="btn" target="_blank" rel="noopener" data-cal="17"></a></div></div>
+    <div class="ec"><div class="day"><b>18</b><span>DEC · FRI</span></div>
+      <div class="eb star"><div class="tag">THE WEDDING DAY</div><h3>Vivaha Muhurtha</h3>
+        <div class="tm">8:05 AM – 8:45 AM</div>
+        <ul><li>Mangalya Dharane in the auspicious Dhanus Lagna</li><li>Bless the couple and join us for the wedding feast</li></ul>
+        <a class="btn" target="_blank" rel="noopener" data-cal="18"></a></div></div>
+  </div>
+  <p class="panch">Swasti Sri Vijayabhyudaya Sri Manripa Shalivahana Shake 1948, Parabhava Nama Samvatsara, Margashira Masa, Shukla Paksha Navami</p>
+</section>
+
+<style>
+.vn{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;max-width:1000px;margin:0 auto}
+.vpic{aspect-ratio:4/3;border-radius:24px;background:linear-gradient(#f3d58b,#d9a441);overflow:hidden;box-shadow:0 14px 34px #0b4a6f1a}
+.vpic svg{width:100%;height:100%;display:block}
+.vn h3{font-size:clamp(24px,3.4vw,32px);color:var(--hd)}
+.vn p{color:var(--mut);margin:8px 0 20px}
+@media(max-width:700px){.vn{grid-template-columns:1fr}}
+</style>
+<section class="band" id="venue">
+  <h2>The Venue</h2>
+  <svg class="orn" viewBox="0 0 160 18"><use href="#o"/></svg>
+  <div class="vn">
+    <div class="vpic" aria-hidden="true">
+      <svg viewBox="0 0 400 300">
+        <rect y="230" width="400" height="70" fill="#1e5b3c"/>
+        <rect x="90" y="120" width="220" height="115" fill="#fff6e4"/><rect x="90" y="225" width="220" height="10" fill="#e9d4ac"/>
+        <path d="M70 124 L200 50 L330 124Z" fill="#0b4a6f"/><path d="M200 50 L330 124 H300Z" fill="#062c45"/>
+        <circle cx="200" cy="96" r="12" fill="#d9a441"/>
+        <path d="M178 235 V180 a22 22 0 0 1 44 0 V235Z" fill="#0b4a6f"/>
+        <g fill="#d9a441"><rect x="110" y="150" width="34" height="40" rx="17"/><rect x="256" y="150" width="34" height="40" rx="17"/></g>
+        <g fill="#2f7a51"><path d="M40 232 C30 170 60 150 52 120 C80 150 70 190 60 232Z"/><path d="M350 232 C340 170 370 150 362 120 C390 150 380 190 370 232Z"/></g>
+        <path d="M90 120 Q120 135 150 120 Q180 135 200 120 Q220 135 250 120 Q280 135 310 120" stroke="#f08a24" stroke-width="4" fill="none"/>
+      </svg>
+    </div>
+    <div>
+      <h3>Smt. Kenchamma H.K. Veerappa Samudaya Bhavana</h3>
+      <p>Community Hall, Shivamogga Road, Harihara, Davanagere District, Karnataka</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Kenchamma+H+K+Veerappa+Samudaya+Bhavana+Shivamogga+Road+Harihara" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.inv{background:var(--card);border-block:1px solid var(--line)}
+.invt{max-width:760px;margin:0 auto;text-align:center}
+.hosts{display:grid;gap:4px;margin:24px 0;font-weight:600;color:var(--hd)}
+.kgrid{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:10px}
+.kids{display:inline-block;margin:0;padding:18px 28px;border:2px dashed var(--gold);border-radius:20px;font-size:16px}
+.kids b{display:block;font:400 34px "Great Vibes",cursive;color:var(--leaf)}
+:root[data-theme=dark] .kids b{color:#8fd1a8}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .kids b{color:#8fd1a8}}
+details{max-width:760px;margin:28px auto 0;border:1px solid var(--line);border-radius:16px;padding:6px 18px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+details ul{margin:6px 0 14px;padding-left:20px;font-size:15px;color:var(--mut)}
+</style>
+<section class="band inv">
+  <h2>With Love, Awaiting You</h2>
+  <svg class="orn" viewBox="0 0 160 18"><use href="#o"/></svg>
+  <div class="invt">
+    <p>As decided by our elders, we joyfully invite you and your family to the wedding celebrations. Please come, bless the couple and accept our hospitality.</p>
+    <div class="hosts">
+      <span>Late Smt. Manjamma, Late Sri B. Basavarajappa &amp; Brothers</span>
+      <span>Smt. Roopa B. &amp; Sri Ningaraj P.</span>
+      <span>Smt. Sarojamma, Sri Goudru Basavarajappa &amp; Brothers</span>
+    </div>
+    <div class="kgrid"><div class="kids"><b>Come to our Mama's wedding!</b>Kum. Kundana N. &amp; Chi. Hitesh N.</div>
+    <div class="kids"><b>Come to our brother's wedding!</b>Rakesh, Tej Kumar, Sanjay, Lohith &amp; Roopa</div></div>
+  </div>
+</section>
+
+<style>
+.ct{text-align:center}
+.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:700px;margin:0 auto}
+.cc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.cc .num{font:26px Marcellus,serif;color:var(--hd);white-space:nowrap}
+.cc .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.cc .wa{background:var(--leaf);color:#fff}
+.ct p.n{color:var(--mut);font-size:15px;margin-top:20px}
+@media(max-width:560px){.cg{grid-template-columns:1fr}}
+</style>
+<section class="band ct" id="contact">
+  <h2>Need Help Finding Us?</h2>
+  <svg class="orn" viewBox="0 0 160 18"><use href="#o"/></svg>
+  <div class="cg">
+    <div class="cc"><div class="num">+91 96864 20222</div><div class="row"><a class="btn" href="tel:+919686420222">Call</a><a class="btn wa" href="https://wa.me/919686420222" target="_blank" rel="noopener">WhatsApp</a></div></div>
+    <div class="cc"><div class="num">+91 82175 80601</div><div class="row"><a class="btn" href="tel:+918217580601">Call</a><a class="btn wa" href="https://wa.me/918217580601" target="_blank" rel="noopener">WhatsApp</a></div></div>
+  </div>
+  <p class="n">Call or WhatsApp us for directions, travel or anything else.</p>
+</section>
+
+<style>
+footer{background:var(--mar2);color:#f3d58b;text-align:center;padding:52px 16px 60px}
+footer h3{font:400 clamp(44px,7vw,64px)/1.1 "Great Vibes",cursive;color:#fff;margin-bottom:8px}
+#copied{display:block;margin-top:10px;font-size:14px;min-height:20px}
+</style>
+<footer>
+  <h3>Naveen ♥ Shilpa</h3>
+  <p>Your presence is our joy, your blessings our greatest gift.</p>
+  <button class="btn" id="share">Copy invitation link</button>
+  <span id="copied" aria-live="polite"></span>
+</footer>
+
+<script>
+{
+  const el=k=>document.getElementById(k);
+  const env=el('env'),seal=el('seal'),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const petals=n=>{if(calm)return;const cols=['#f08a24','#ffb703','#e63946','#ffd166','#f3d58b'];
+    for(let i=0;i<n;i++){const p=document.createElement('span');p.className='petal';
+      p.style.left=Math.random()*100+'vw';p.style.background=cols[i%cols.length];
+      p.style.setProperty('--dx',(Math.random()*160-80)+'px');p.style.setProperty('--r',(Math.random()*720-360)+'deg');
+      p.style.animationDuration=(5+Math.random()*5)+'s';p.style.animationDelay=(Math.random()*3)+'s';
+      document.body.appendChild(p);setTimeout(()=>p.remove(),14000)}};
+
+  /* Original soft wedding music: piano arpeggios, warm pad and a gentle bell melody (D major, I–V–vi–IV) */
+  const AC=window.AudioContext||window.webkitAudioContext;
+  let ac,master,bus,playing=false,next=0,step=0,loop;
+  const f=m=>440*2**((m-69)/12),Q=.38;
+  const CH=[[38,62,66,69],[33,61,64,69],[35,62,66,71],[31,62,67,71]];
+  const MEL=[[[78,4],[76,2],[74,2]],[[76,4],[73,2],[69,2]],[[74,3],[73,1],[71,4]],[[69,4],[71,2],[69,2]],
+             [[81,4],[78,2],[81,2]],[[76,2],[78,2],[76,2],[73,2]],[[74,4],[78,4]],[[76,6],[0,2]]];
+  const setup=()=>{ac=new AC();master=ac.createGain();master.gain.value=0;master.connect(ac.destination);
+    bus=ac.createGain();bus.connect(master);
+    const len=ac.sampleRate*2.8,ir=ac.createBuffer(2,len,ac.sampleRate);
+    for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*(1-i/len)**3}
+    const rv=ac.createConvolver();rv.buffer=ir;const wet=ac.createGain();wet.gain.value=.5;bus.connect(rv);rv.connect(wet);wet.connect(master)};
+  const tone=(m,t,v,dec,parts)=>{const g=ac.createGain();g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+dec);g.connect(bus);
+    parts.forEach(([mul,amp])=>{const o=ac.createOscillator(),og=ac.createGain();o.frequency.value=f(m)*mul;og.gain.value=amp;o.connect(og);og.connect(g);o.start(t);o.stop(t+dec+.05)})};
+  const pad=(ch,t,d)=>{const g=ac.createGain(),lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=900;
+    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.022,t+d*.4);g.gain.exponentialRampToValueAtTime(.0001,t+d+.4);lp.connect(g);g.connect(bus);
+    ch.slice(1).forEach(m=>[-6,6].forEach(dt=>{const o=ac.createOscillator();o.type='sawtooth';o.frequency.value=f(m-12);o.detune.value=dt;o.connect(lp);o.start(t);o.stop(t+d+.5)}))};
+  const PIANO=[[1,1],[2,.35],[3,.12]],BELL=[[1,1],[2,.5],[4.2,.08]],ARP=[1,2,3,2,1,2,3,0];
+  const sched=()=>{while(next<ac.currentTime+1){
+      const bar=Math.floor(step/8),e=step%8,ch=CH[bar%4],t=next;
+      if(e===0){tone(ch[0],t,.09,3,PIANO);pad(ch,t,Q*8)}
+      const n=ARP[e];tone(n?ch[n]:ch[1]+12,t,.035,1.6,PIANO);
+      if(Math.floor(bar/8)%3!==2){let pos=0;for(const [m,len] of MEL[bar%8]){if(pos===e&&m)tone(m,t,.06,len*Q+1.2,BELL);pos+=len}}
+      next+=Q;step++}};
+  const play=()=>{if(!AC)return;try{if(!ac)setup();ac.resume();next=Math.max(next,ac.currentTime+.1);
+      master.gain.cancelScheduledValues(ac.currentTime);master.gain.setValueAtTime(master.gain.value,ac.currentTime);master.gain.linearRampToValueAtTime(.5,ac.currentTime+3);
+      clearInterval(loop);loop=setInterval(sched,200);sched();playing=true}catch(e){}};
+  const stop=()=>{if(!ac)return;playing=false;master.gain.cancelScheduledValues(ac.currentTime);master.gain.setValueAtTime(master.gain.value,ac.currentTime);master.gain.linearRampToValueAtTime(0,ac.currentTime+.6);
+      clearInterval(loop);setTimeout(()=>{if(!playing)ac.suspend()},700)};
+  let wasOn=false;document.addEventListener('visibilitychange',()=>{if(document.hidden){wasOn=playing;if(playing)stop()}else if(wasOn)play()});
+  const open=()=>{if(env.classList.contains('open'))return;env.classList.add('open');document.body.style.overflow='';petals(40);play()};
+  document.body.style.overflow='hidden';
+  seal.addEventListener('click',open);seal.focus();
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')open()});
+  setInterval(()=>{if(!document.hidden&&env.classList.contains('open'))petals(6)},9000);
+
+  let lv='';for(let i=0;i<40;i++){const x=15+i*30,y=6+(x/1200)*(1-x/1200)*40;
+    lv+=`<use href="#lf" transform="translate(${x} ${y.toFixed(1)}) rotate(${i%2?8:-8})" fill="${i%3===1?'#d9a441':'#2f7a51'}"/>`;
+    if(i%5===2)lv+=`<circle cx="${x}" cy="${(y+64).toFixed(1)}" r="5" fill="#f08a24"/>`}
+  el('tg').innerHTML=lv;
+
+  const T=new Date('2026-12-18T08:05:00+05:30').getTime();
+  const tick=()=>{let t=Math.max(0,T-Date.now());
+    if(t===0){el('cdg').hidden=true;el('done').hidden=false;return}
+    const d=Math.floor(t/864e5);t%=864e5;const h=Math.floor(t/36e5);t%=36e5;const m=Math.floor(t/6e4),s=Math.floor(t%6e4/1e3);
+    el('d').textContent=d;el('h').textContent=String(h).padStart(2,'0');el('m').textContent=String(m).padStart(2,'0');el('s').textContent=String(s).padStart(2,'0')};
+  tick();setInterval(tick,1000);
+
+  const loc='Smt. Kenchamma H.K. Veerappa Samudaya Bhavana, Shivamogga Road, Harihara';
+  const cal={16:['Naveen & Shilpa — Devara Karya, Haldi & Dance','20261216/20261217'],
+             17:['Naveen & Shilpa — Reception','20261217T140000Z/20261217T170000Z'],
+             18:['Naveen & Shilpa — Wedding Muhurtha','20261218T023500Z/20261218T031500Z']};
+  document.querySelectorAll('[data-cal]').forEach(a=>{const c=cal[a.dataset.cal];
+    a.textContent='Add to Google Calendar';
+    a.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(c[0])+'&dates='+c[1]+(a.dataset.cal==='16'?'':'&location='+encodeURIComponent(loc))+'&details='+encodeURIComponent('Wedding of Naveen Kumar B. & Shilpa G.G. Contact: 9686420222, 8217580601')});
+
+
+
+  el('share').addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(location.href.split('#')[0]);el('copied').textContent='Link copied — share it on WhatsApp!'}
+    catch(e){el('copied').textContent='Copy the link from your browser address bar'}});
+}
+</script>
+</body>
+</html>
